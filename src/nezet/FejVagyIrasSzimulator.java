@@ -4,6 +4,8 @@ import java.util.Random;
 
 public class FejVagyIrasSzimulator extends javax.swing.JFrame {
 
+    private static Random rnd = new Random();
+    
     public FejVagyIrasSzimulator() {
         initComponents();
     }
@@ -142,7 +144,6 @@ public class FejVagyIrasSzimulator extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnInditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnInditActionPerformed
-        Random rnd = new Random();
         String erme = "F";
         if(rnd.nextInt(2) == 1){
             erme = "I";
