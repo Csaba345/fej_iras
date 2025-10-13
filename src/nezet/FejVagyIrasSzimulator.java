@@ -144,10 +144,12 @@ public class FejVagyIrasSzimulator extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnInditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnInditActionPerformed
-        String erme = "F";
+        String erme;
         double dobas = rnd.nextDouble();//[0;1[
         if(dobas <= 0.5){
             erme = "I";
+        }else{
+            erme = "F";
         }
         txaMegjelenit.setText(dobas + ": " + erme);
     }//GEN-LAST:event_btnInditActionPerformed
