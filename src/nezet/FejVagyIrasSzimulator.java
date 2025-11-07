@@ -146,14 +146,13 @@ public class FejVagyIrasSzimulator extends javax.swing.JFrame {
     private void btnInditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnInditActionPerformed
         String erme = "F";
         int ism = 1;
-        int ismDb = (int)numDobasokSzama.getValue();
-       
-        while(ism <= ismDb){
+        int dobasokszama = (int)numDobasokSzama.getValue();
+        while(ism <= dobasokszama){
             /* dobás */
             boolean dobas = rnd.nextBoolean();//[0;1[
             
             /* ellenőrzés */
-            if(dobas ){
+            if(dobas){
                 erme = "I";
                 
 
