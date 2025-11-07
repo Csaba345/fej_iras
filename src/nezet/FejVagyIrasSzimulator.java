@@ -37,7 +37,8 @@ public class FejVagyIrasSzimulator extends javax.swing.JFrame {
 
         numDobasokSzama.setModel(new javax.swing.SpinnerNumberModel(1, 1, null, 1));
 
-        chbUtolso.setText("Csak az utolsót mutatja");
+        chbUtolso.setSelected(true);
+        chbUtolso.setText("Újat hozzáfűzi");
 
         buttonGroup1.add(rdbSzokoz);
         rdbSzokoz.setSelected(true);
@@ -146,15 +147,15 @@ public class FejVagyIrasSzimulator extends javax.swing.JFrame {
     private void btnInditActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnInditActionPerformed
         String erme = "F";
         int ism = 1;
-        int dobasokszama = (int)numDobasokSzama.getValue();
-        while(ism <= dobasokszama){
+        int dobasokSzama = (int)numDobasokSzama.getValue();
+        while(ism <= dobasokSzama){
             /* dobás */
             boolean dobas = rnd.nextBoolean();//[0;1[
             
             /* ellenőrzés */
             if(dobas){
                 erme = "I";
-                
+            }   
 
             
             /* korábbi és aktuális kimenet */

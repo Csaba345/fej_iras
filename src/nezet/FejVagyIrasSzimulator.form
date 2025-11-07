@@ -130,7 +130,8 @@
         </Component>
         <Component class="javax.swing.JCheckBox" name="chbUtolso">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Csak az utols&#xf3;t mutatja"/>
+            <Property name="selected" type="boolean" value="true"/>
+            <Property name="text" type="java.lang.String" value="&#xda;jat hozz&#xe1;f&#x171;zi"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JRadioButton" name="rdbSzokoz">
